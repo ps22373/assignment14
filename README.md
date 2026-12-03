@@ -95,14 +95,17 @@ playwright install chromium
 Run the Playwright authentication E2E tests:
 
 ```bash
-pytest tests/e2e/test_auth_playwright.py -v
+pytest tests/e2e/test_calculation_playwright.py -v
 ```
 
 The E2E tests cover the following scenarios:
-- Successful registration using valid user information.
-- Successful login using correct credentials.
-- Registration with a password that does not meet the minimum length requirement.
-- Login using an incorrect password.
+- Successfully creating a calculation.
+- Retrieving an existing calculation.
+- Updating a calculation.
+- Deleting a calculation.
+- Handling invalid calculation inputs.
+- Rejecting unauthorized access.
+- Handling error responses.
 
 The tests verify that the frontend displays the appropriate success or error messages after form submission.
 
