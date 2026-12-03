@@ -6,7 +6,7 @@ Clone the course project:
 
 ```bash
 git clone git@github.com:ps22373/assignment14.git
-cd assignment13
+cd assignment14
 ```
 
 ---
