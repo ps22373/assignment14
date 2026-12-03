@@ -118,7 +118,7 @@ pytest tests/e2e/ -v
 
 The project Docker image is available at:
 
-https://hub.docker.com/r/ps223/assignment13
+https://hub.docker.com/r/ps223/assignment14
 
 To pull the image:
 ```bash
